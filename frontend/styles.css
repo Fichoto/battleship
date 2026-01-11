@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+
+.status-panel {
+    flex: 1;
+}
+
+.status-panel p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 0.95em;
+}
+
+.status-panel span {
+    font-weight: bold;
+    color: #667eea;
+}
+
+.btn-new-game {
+    padding: 10px 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background 0.3s;
+    white-space: nowrap;
+    margin-left: 20px;
+}
+
+.btn-new-game:hover {
+    background: #764ba2;
+}
+
+.btn-new-game:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.message-panel {
+    text-align: center;
+    margin-bottom: 20px;
+    min-height: 30px;
+}
+
+.message-panel p {
+    color: #333;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.message-panel p.hit {
+    color: #e74c3c;
+}
+
+.message-panel p.miss {
+    color: #3498db;
+}
+
+.message-panel p.sunk {
+    color: #27ae60;
+}
+
+.message-panel p.already {
+    color: #f39c12;
+}
+
+.grid-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(10, 40px);
+    grid-gap: 1px;
+    background: #333;
+    padding: 1px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.cell {
+    width: 40px;
+    height: 40px;
+    background: #e8e8e8;
+    border: none;
+    cursor: pointer;
+    font-size: 0.8em;
+    font-weight: bold;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cell:hover:not(.disabled):not(.fired) {
+    background: #d0d0d0;
+    transform: scale(1.05);
+}
+
+.cell.miss {
+    background: #3498db;
+    color: white;
+    cursor: not-allowed;
+}
+
+.cell.hit {
+    background: #e74c3c;
+    color: white;
+    cursor: not-allowed;
+}
+
+.cell.sunk {
+    background: #27ae60;
+    color: white;
+    cursor: not-allowed;
+}
+
+.cell.disabled {
+    cursor: not-allowed;
+}
+
+.cell.fired {
+    cursor: not-allowed;
+}

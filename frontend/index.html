@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battleship Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Battleship</h1>
+        
+        <div class="game-info">
+            <div class="status-panel">
+                <p>Game ID: <span id="gameId">-</span></p>
+                <p>Ships Left: <span id="shipsLeft">-</span></p>
+                <p>Status: <span id="status">-</span></p>
+            </div>
+            <button id="newGameBtn" class="btn-new-game">New Game</button>
+        </div>
+        
+        <div class="message-panel">
+            <p id="message"></p>
+        </div>
+        
+        <div class="grid-container">
+            <div id="gameGrid" class="grid"></div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

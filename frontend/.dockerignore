@@ -1,0 +1,5 @@
+user-agent nginx
+.git
+.gitignore
+README.md
+.DS_Store
